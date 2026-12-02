@@ -1,0 +1,71 @@
+{
+    "name": "eugeneerg/collections-symfony",
+    "description": "Symfony Serializer and VarDumper integration for eugeneerg/collections",
+    "license": "MIT",
+    "type": "library",
+    "keywords": [
+        "collection",
+        "immutable",
+        "typed",
+        "symfony",
+        "serializer",
+        "denormalizer"
+    ],
+    "homepage": "https://github.com/EugeneErg/collections-symfony",
+    "authors": [
+        {
+            "name": "EugeneErg",
+            "homepage": "https://github.com/EugeneErg"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/EugeneErg/collections-symfony/issues",
+        "source": "https://github.com/EugeneErg/collections-symfony"
+    },
+    "require": {
+        "php": "^8.2",
+        "eugeneerg/collections": "^1.4",
+        "symfony/serializer": "^6.4 || ^7.0 || ^8.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.64",
+        "phpstan/phpstan": "^2.3.7",
+        "phpstan/phpstan-phpunit": "^2.0",
+        "phpstan/phpstan-strict-rules": "^2.0",
+        "phpunit/phpunit": "^11.5",
+        "symfony/property-access": "^6.4 || ^7.0 || ^8.0",
+        "symfony/property-info": "^6.4 || ^7.0 || ^8.0",
+        "symfony/var-dumper": "^6.4 || ^7.0 || ^8.0"
+    },
+    "suggest": {
+        "symfony/var-dumper": "dump() and the debug toolbar show collection elements instead of internals"
+    },
+    "minimum-stability": "stable",
+    "autoload": {
+        "psr-4": {
+            "EugeneErg\\Collections\\Symfony\\": "src/"
+        },
+        "files": [
+            "src/register.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "EugeneErg\\Collections\\Symfony\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "check": [
+            "@cs",
+            "@stan",
+            "@test"
+        ],
+        "cs": "php-cs-fixer check --diff",
+        "cs-fix": "php-cs-fixer fix",
+        "stan": "phpstan analyse --memory-limit=1G",
+        "test": "phpunit"
+    }
+}
