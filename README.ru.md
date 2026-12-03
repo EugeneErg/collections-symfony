@@ -2,7 +2,7 @@
 
 Интеграция [eugeneerg/collections](https://github.com/EugeneErg/Collections) с [Symfony](https://symfony.com): неизменяемые типизированные коллекции в Serializer и в `dump()`.
 
-[English version](README.md)
+[English version](README.md) · [Документация](https://eugeneerg.github.io/collections-docs/)
 
 ## Зачем
 
