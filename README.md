@@ -2,7 +2,7 @@
 
 [Symfony](https://symfony.com) integration for [eugeneerg/collections](https://github.com/EugeneErg/Collections): immutable typed collections in Serializer and in `dump()`.
 
-[Русская версия](README.ru.md)
+[Русская версия](README.ru.md) · [Documentation](https://eugeneerg.github.io/collections-docs/)
 
 ## Why
 
